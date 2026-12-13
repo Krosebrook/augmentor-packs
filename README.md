@@ -1,5 +1,20 @@
 # Loxihart Ballast · Cadence Packs
 
+## Choose your interface
+
+| Interface | Where you work | First step |
+| --- | --- | --- |
+| [GUI guide](access/GUI.md) | Web browser, desktop app, mobile app or IDE panel | Use one coaching exercise as text. |
+| [CLI guide](access/CLI.md) | Local terminal, IDE terminal or remote shell | Install one coaching pack inside Claude Code. |
+
+Five optional stdio add-ons require a host that can launch Node.js 18+ and reach their public data sources. Without them, supply the data yourself or leave live facts unverified.
+
+## First use
+
+The coaching packs ask only for missing context. Delegates return gaps to the caller. The five optional MCP add-ons remain separate and require their own setup.
+
+Try “Set this up for my workflow” with a specific task. Answer only what matters, say “skip” for a generic draft, or “reset setup” to start over. Answers stay in the task instructions. Host chat retention still applies. No automatic account sync or profile storage.
+
 > **Loxihart Suite:** `Loxihart Ballast` (`loxihart-ballast`) · **Architectural Role:** Cadence Packs · **Lexicon:** *Ballast*
 > **Purpose:** Claude Code plugin marketplace of coaching, verification, and workflow acceleration packs.
 
@@ -44,7 +59,7 @@ Separate, opt-in plugins that run a local zero-dependency Node.js MCP server (No
 | [`tools-sec-edgar`](plugins/tools-sec-edgar) | SEC filings, key financials, XBRL history | none (optional `sec_user_agent` option) |
 | [`tools-domain-checks`](plugins/tools-domain-checks) | DNS (DoH), RDAP registration/expiry, TLS expiry | none |
 
-## Install
+## Install in Claude Code (CLI)
 
 Inside Claude Code:
 

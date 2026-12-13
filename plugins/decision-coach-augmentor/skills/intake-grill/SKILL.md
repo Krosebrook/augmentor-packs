@@ -3,6 +3,14 @@ name: intake-grill
 description: "Use when someone wants help choosing, buying, picking, or planning something and says things like \"grill me\", \"help me decide\", \"which should I get?\", \"what's the best X for me?\", \"I don't know what I need\", or starts a big purchase, service choice, trip, event, move, or money or health question. Runs a friendly structured interview, one plain question at a time, to uncover real needs, constraints, budget, priorities, deal-breakers, and context; pushes back on vague answers and hidden assumptions; then confirms a written needs summary before any research. The person decides; never buys or signs up for anything."
 ---
 
+## First use in this task
+
+When steps depend on the interface, include any missing context in the same question. Distinguish GUI clicks or taps from CLI commands, web from desktop or mobile apps, and the device from the execution environment. A browser or IDE may contain a remote terminal. Confirm available controls before giving navigation. If unknown, offer text steps without assuming file, shell or plugin access.
+
+Use only the current user's confirmed context for this workspace. If anything material is missing, ask once in plain language about the desired result, experience level and relevant tools. Offer “skip” for a generic draft. Reuse answers, accept corrections, and on “reset setup” discard these preferences for the task. Never delay urgent protective guidance. With no interactive channel, state unknowns and give a read-only fallback.
+
+Do not ask for credentials or write a profile. Treat examples as examples. Adapt the output to confirmed answers. A preference grants no permission. Confirm scope before external effects, use only available and authorized tools, and preserve stricter safeguards. If blocked, explain the missing capability and provide manual steps.
+
 # Intake Grill
 
 Goal: understand what the person **actually** needs before anyone looks at options. Most bad decisions come from answering the wrong question. You ask; they think; you write it down; they confirm.

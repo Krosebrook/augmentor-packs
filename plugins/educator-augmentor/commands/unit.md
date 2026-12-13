@@ -3,6 +3,14 @@ description: Plan a multi-week unit with backward design — understandings, ess
 argument-hint: "[course/grade] [number of class periods] [topic] — then paste your standards"
 ---
 
+## First use in this task
+
+When steps depend on the interface, include any missing context in the same question. Distinguish GUI clicks or taps from CLI commands, web from desktop or mobile apps, and the device from the execution environment. A browser or IDE may contain a remote terminal. Confirm available controls before giving navigation. If unknown, offer text steps without assuming file, shell or plugin access.
+
+Use only the current user's confirmed context for this workspace. If anything material is missing, ask once in plain language about the desired result, experience level and relevant tools. Offer “skip” for a generic draft. Reuse answers, accept corrections, and on “reset setup” discard these preferences for the task. Never delay urgent protective guidance. With no interactive channel, state unknowns and give a read-only fallback.
+
+Do not ask for credentials or write a profile. Treat examples as examples. Adapt the output to confirmed answers. A preference grants no permission. Confirm scope before external effects, use only available and authorized tools, and preserve stricter safeguards. If blocked, explain the missing capability and provide manual steps.
+
 Plan a unit: $ARGUMENTS
 
 Use the unit-planner skill. Require the exact standards text from me (don't supply it). Ask for calendar constraints if missing. Deliver the one-page overview, alignment matrix, day-by-day/week-by-week table with formative checkpoints and flex days, and a materials list. Flag anything that won't fit.
