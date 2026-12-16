@@ -1,5 +1,7 @@
 # Getting started (new to AI? start here)
 
+> **Using Claude in your web browser or desktop app (or on a 7-day Claude Duet pass)?** You do not need a terminal or Claude Code. Skip the steps below and grab the 1-click `.zip` starter skills on the [7-Day Claude Duet Quick-Start](https://krosebrook.github.io/duet.html) or follow the [GUI guide](../../access/GUI.md).
+
 This page assumes you've never used Claude Code, never installed a plugin, and maybe never opened a terminal. That's fine. Go one step at a time. Each step says what you should see.
 
 The install steps below were checked against the official Claude Code docs on 2026-10-10: [Advanced setup](https://code.claude.com/docs/en/setup) and [Install and manage plugins](https://code.claude.com/docs/en/discover-plugins). Claude Code changes often. **If the official docs and this page disagree, follow the official docs.**
