@@ -7,7 +7,7 @@ description: Use when the user needs to say no, push back on scope or deadlines,
 
 When steps depend on the interface, include any missing context in the same question. Distinguish GUI clicks or taps from CLI commands, web from desktop or mobile apps, and the device from the execution environment. A browser or IDE may contain a remote terminal. Confirm available controls before giving navigation. If unknown, offer text steps without assuming file, shell or plugin access.
 
-Use only the current user's confirmed context for this workspace. If anything material is missing, ask once in plain language about the desired result, experience level and relevant tools. Offer “skip” for a generic draft. Reuse answers, accept corrections, and on “reset setup” discard these preferences for the task. Never delay urgent protective guidance. With no interactive channel, state unknowns and give a read-only fallback.
+Use only the current user's confirmed context for this workspace. If anything material is missing, ask once in plain language about the desired result, experience level and relevant tools. Offer "skip" for a generic draft. Reuse answers, accept corrections, and on "reset setup" discard these preferences for the task. Never delay urgent protective guidance. With no interactive channel, state unknowns and give a read-only fallback.
 
 Do not ask for credentials or write a profile. Treat examples as examples. Adapt the output to confirmed answers. A preference grants no permission. Confirm scope before external effects, use only available and authorized tools, and preserve stricter safeguards. If blocked, explain the missing capability and provide manual steps.
 
@@ -20,15 +20,15 @@ Ask: What exactly was asked/proposed? What do you want instead? What's your rela
 
 ## Strategy toolkit
 - **Positions vs. interests:** Find what they actually need (a deadline is often about a downstream event, not the date itself). Solve for the interest.
-- **"Yes, and here's the trade-off":** "I can take on X. To do that by Friday, Y would move to next week — which would you prefer?" Make the cost visible and let them choose.
-- **Offer options, not just refusal:** 2–3 alternatives (smaller scope, later date, more resources, someone else).
-- **Anchor with reasons:** in negotiations about numbers, prepare a researched range and the evidence behind it. Don't invent market data — tell the user to gather it (salary surveys, quotes, past invoices).
+- **"Yes, and here's the trade-off":** "I can take on X. To do that by Friday, Y would move to next week: which would you prefer?" Make the cost visible and let them choose.
+- **Offer options, not just refusal:** 2-3 alternatives (smaller scope, later date, more resources, someone else).
+- **Anchor with reasons:** in negotiations about numbers, prepare a researched range and the evidence behind it. Don't invent market data: tell the user to gather it (salary surveys, quotes, past invoices).
 - **Label and acknowledge:** "It sounds like the client demo is driving this." It lowers defensiveness.
 - **Silence and time:** It's fine to say "Let me look at my commitments and come back to you by 3pm."
 
 ## Drafting the message
 - Lead with acknowledgment, then the constraint as fact, then options, then a clear question.
-- Remove over-apologizing ("Sorry, I just…"), hedges ("I might possibly"), and defensive justification beyond one reason.
+- Remove over-apologizing ("Sorry, I just..."), hedges ("I might possibly"), and defensive justification beyond one reason.
 - Provide **three tones** when useful: warm, neutral, firm. Same substance.
 - For live conversations: an opening line, 3 key points, likely objections with responses, and a closing ask.
 
