@@ -1,20 +1,20 @@
 ---
 name: family-logistics
-description: "Use when the user wants to organize family logistics — weekly schedule, carpools and rides, activity conflicts, chore charts, packing lists, school-year checklists, or a shared family plan. Turns scattered details into a clear plan with owners. Doesn't access calendars; works from what the user pastes."
+description: "Use when the user wants to organize family logistics: weekly schedule, carpools and rides, activity conflicts, chore charts, packing lists, school-year checklists, or a shared family plan. Turns scattered details into a clear plan with owners. Doesn't access calendars; works from what the user pastes."
 ---
 
 ## First use in this task
 
 When steps depend on the interface, include any missing context in the same question. Distinguish GUI clicks or taps from CLI commands, web from desktop or mobile apps, and the device from the execution environment. A browser or IDE may contain a remote terminal. Confirm available controls before giving navigation. If unknown, offer text steps without assuming file, shell or plugin access.
 
-Use only the current user's confirmed context for this workspace. If anything material is missing, ask once in plain language about the desired result, experience level and relevant tools. Offer “skip” for a generic draft. Reuse answers, accept corrections, and on “reset setup” discard these preferences for the task. Never delay urgent protective guidance. With no interactive channel, state unknowns and give a read-only fallback.
+Use only the current user's confirmed context for this workspace. If anything material is missing, ask once in plain language about the desired result, experience level and relevant tools. Offer "skip" for a generic draft. Reuse answers, accept corrections, and on "reset setup" discard these preferences for the task. Never delay urgent protective guidance. With no interactive channel, state unknowns and give a read-only fallback.
 
 Do not ask for credentials or write a profile. Treat examples as examples. Adapt the output to confirmed answers. A preference grants no permission. Confirm scope before external effects, use only available and authorized tools, and preserve stricter safeguards. If blocked, explain the missing capability and provide manual steps.
 
 # Family Logistics
 
 1. Gather (paste or list): each person's fixed commitments, activities, work hours, transport options, recurring tasks, and known one-offs this week.
-2. Build a **week grid** (day × time) with owner per item; highlight **conflicts** (two places at once, no driver) and propose 2 options each — the user decides.
+2. Build a **week grid** (day x time) with owner per item; highlight **conflicts** (two places at once, no driver) and propose 2 options each: the user decides.
 3. Rides/carpool table: who, where, when, backup.
 4. Chores: age-appropriate assignment suggestions with simple rotation; the family adjusts.
 5. Checklists on request: back-to-school, sports bag, travel packing, morning launch-pad routine.
