@@ -1,10 +1,12 @@
 # Loxihart Ballast · Cadence Packs
 
+> **Not a developer? Using Claude in your browser or desktop app?** Skip the terminal commands below. Start with the [7-Day Claude Duet Quick-Start & 1-Click Downloads](https://krosebrook.github.io/duet.html) or open the [GUI guide](access/GUI.md) for 1-click `.zip` installs.
+
 ## Choose your interface
 
 | Interface | Where you work | First step |
 | --- | --- | --- |
-| [GUI guide](access/GUI.md) | Web browser, desktop app, mobile app or IDE panel | Use one coaching exercise as text. |
+| [GUI guide](access/GUI.md) | Web browser, desktop app, mobile app or IDE panel | Download a 1-click `.zip` skill or paste one coaching exercise. |
 | [CLI guide](access/CLI.md) | Local terminal, IDE terminal or remote shell | Install one coaching pack inside Claude Code. |
 
 Five optional stdio add-ons require a host that can launch Node.js 18+ and reach their public data sources. Without them, supply the data yourself or leave live facts unverified.
@@ -13,18 +15,18 @@ Five optional stdio add-ons require a host that can launch Node.js 18+ and reach
 
 The coaching packs ask only for missing context. Delegates return gaps to the caller. The five optional MCP add-ons remain separate and require their own setup.
 
-Try “Set this up for my workflow” with a specific task. Answer only what matters, say “skip” for a generic draft, or “reset setup” to start over. Answers stay in the task instructions. Host chat retention still applies. No automatic account sync or profile storage.
+Try "Set this up for my workflow" with a specific task. Answer only what matters, say "skip" for a generic draft, or "reset setup" to start over. Answers stay in the task instructions. Host chat retention still applies. No automatic account sync or profile storage.
 
 > **Loxihart Suite:** `Loxihart Ballast` (`loxihart-ballast`) · **Architectural Role:** Cadence Packs · **Lexicon:** *Ballast*
 > **Purpose:** Claude Code plugin marketplace of coaching, verification, and workflow acceleration packs.
 
-Fifteen Claude Code augmentor packs (plus five optional tool add-ons) built on one idea: **augment the human, don't replace them.** Every pack coaches, scaffolds, checks, and accelerates *your* work — it asks the questions a good mentor would, catches the errors a good reviewer would, and drafts the boring parts for you to own. It doesn't ghostwrite graded work, send messages on your behalf, grade your students, or invent facts and data.
+Fifteen Claude Code augmentor packs (plus five optional tool add-ons) built on one idea: **augment the human, don't replace them.** Every pack coaches, scaffolds, checks, and accelerates *your* work. It asks the questions a good mentor would, catches the errors a good reviewer would, and drafts the boring parts for you to own. It doesn't ghostwrite graded work, send messages on your behalf, grade your students, or invent facts and data.
 
 Marketplace name: **`augmentor-packs`** · Owner: Kyle Rosebrook · License: MIT
 
-> **🌱 New to AI? [Start here](docs/beginners/getting-started.md)** — install Claude Code and your first pack step by step, then try [`ai-beginner-augmentor`](plugins/ai-beginner-augmentor). Also: [first 10 minutes](docs/beginners/first-10-minutes.md) · [glossary](docs/beginners/glossary.md) · [troubleshooting](docs/beginners/troubleshooting-for-beginners.md).
+> **New to AI? [Start here](docs/beginners/getting-started.md):** install Claude Code and your first pack step by step, then try [`ai-beginner-augmentor`](plugins/ai-beginner-augmentor). Also: [first 10 minutes](docs/beginners/first-10-minutes.md) · [glossary](docs/beginners/glossary.md) · [troubleshooting](docs/beginners/troubleshooting-for-beginners.md).
 
-📖 **Documentation:** [docs/index.md](docs/index.md) — [installation](docs/installation.md) · [packs](docs/index.md#pack-comparison) · [guardrails](docs/guardrails.md) · [contributing](CONTRIBUTING.md) · [releasing](docs/releasing.md) · [roadmap](docs/roadmap.md) · [FAQ](docs/faq.md) · [changelog](CHANGELOG.md)
+**Documentation:** [docs/index.md](docs/index.md) ([installation](docs/installation.md) · [packs](docs/index.md#pack-comparison) · [guardrails](docs/guardrails.md) · [contributing](CONTRIBUTING.md) · [releasing](docs/releasing.md) · [roadmap](docs/roadmap.md) · [FAQ](docs/faq.md) · [changelog](CHANGELOG.md))
 
 | Plugin | For | Level | Skills | Commands | Agents |
 |---|---|---|---|---|---|
@@ -46,7 +48,7 @@ Marketplace name: **`augmentor-packs`** · Owner: Kyle Rosebrook · License: MIT
 
 **Level** = how much tech or AI experience a pack assumes (Beginner / Intermediate / Advanced); see [levels](docs/index.md#levels).
 
-No MCP servers, hooks, executables, or API keys in any augmentor pack — every pack is pure skills, commands, and subagents. `decision-coach-augmentor` uses Claude Code's built-in, read-only `WebSearch` and `WebFetch` tools for research (Claude Code may ask your permission).
+No MCP servers, hooks, executables, or API keys in any augmentor pack. Every pack is pure skills, commands, and subagents. `decision-coach-augmentor` uses Claude Code's built-in, read-only `WebSearch` and `WebFetch` tools for research (Claude Code may ask your permission).
 
 ### Optional tool add-ons (MCP)
 Separate, opt-in plugins that run a local zero-dependency Node.js MCP server (Node 18+) and call public, key-free APIs. Install them only if you want live data; see [docs/packs/tools.md](docs/packs/tools.md).
@@ -135,5 +137,5 @@ node scripts/test_tools.mjs                    # live MCP stdio test (network)
 1. **You do the thinking; the pack sequences it.** Hints before answers, feedback before rewrites, questions before plans.
 2. **No invented facts.** Sources, standards, statistics, testimonials, and figures come from you; gaps are marked (`[CHECK]`, `[DATA NEEDED]`, `[verify]`).
 3. **Drafts, not actions.** Nothing is sent, posted, or graded on your behalf.
-4. **Opinionated defaults, stated plainly** — and easy to override.
+4. **Opinionated defaults, stated plainly** and easy to override.
 5. **Not professional advice.** Legal, tax, HR, and medical questions go to qualified people.
