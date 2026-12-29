@@ -11,7 +11,7 @@ Optional MCP tool add-on: list GitHub releases, read the latest release notes, a
 ```
 Requires Node.js 18+ on your PATH. Check it connected with `/mcp` (server name `github-releases`).
 
-**Claude Code only.** This add-on runs a small program on your computer, so it has no web or phone version.
+**Claude Code only.** This add-on runs a small program on your computer, so it has no web version.
 
 ## What it provides
 - MCP server `github-releases` (declared in [`.mcp.json`](.mcp.json), launched as `node ${CLAUDE_PLUGIN_ROOT}/server.mjs`)

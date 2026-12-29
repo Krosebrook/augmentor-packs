@@ -15,6 +15,6 @@ Plan a lesson: $ARGUMENTS
 
 Use the lesson-plan-builder skill. If I haven't pasted the exact standards text, ask for it — do not supply standards from memory. Ask (in one message) for anything else essential that's missing: lesson length, prior knowledge, class needs. Then give the one-page plan: objectives mapped to standard text, timed table with teacher/student actions and CFUs, exit ticket with key, misconceptions, and materials.
 
-Before you hand over the lesson, have the `alignment-checker` agent review it, then fix or flag what it finds. If agents can't run here, apply its checks yourself.
+Before you hand over the lesson, have the `alignment-checker` agent review it (give it the draft and the source material the user supplied), then fix or flag what it finds. If agents can't run here, apply its checks yourself.
 
-Before you hand over the lesson materials, have the `bias-accessibility-reviewer` agent review it, then fix or flag what it finds. If agents can't run here, apply its checks yourself.
+Before you hand over the lesson materials, have the `bias-accessibility-reviewer` agent review it (give it the draft and the source material the user supplied), then fix or flag what it finds. If agents can't run here, apply its checks yourself.

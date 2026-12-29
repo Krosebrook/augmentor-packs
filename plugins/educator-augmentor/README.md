@@ -16,7 +16,7 @@ On Claude Code 2.1.275 or later you can also install in one step from GitHub:
 /plugin install educator-augmentor --marketplace Krosebrook/augmentor-packs
 ```
 
-**Claude on the web or your phone:** plugins don't install there. You can upload this pack's skills one at a time as zip files instead. The [GUI guide](../../access/GUI.md) lists the ready-made zips and how to build the rest.
+**Claude on the web (no terminal):** these steps are for Claude Code. This pack has no ready-made zip files yet; the [GUI guide](../../access/GUI.md) explains how to build them on a computer with Python.
 
 ## Skills
 | Skill | Use it when |

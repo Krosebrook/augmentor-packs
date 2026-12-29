@@ -15,4 +15,4 @@ $ARGUMENTS
 
 Using the roi-model-builder skill: list the inputs needed, mark missing ones `[DATA NEEDED]`, then lay out the inputs/calculations/summary tabs with formulas and three scenarios.
 
-Before you hand over the ROI model, have the `assumption-auditor` agent review it, then fix or flag what it finds. If agents can't run here, apply its checks yourself.
+Before you hand over the ROI model, have the `assumption-auditor` agent review it (give it the draft and the source material the user supplied), then fix or flag what it finds. If agents can't run here, apply its checks yourself.

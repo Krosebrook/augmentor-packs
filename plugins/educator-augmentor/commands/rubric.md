@@ -15,4 +15,4 @@ Create a rubric for: $ARGUMENTS
 
 Use the rubric-generator skill: 3–6 criteria tied to the objectives I provide, observable descriptors with parallel language across levels, weighting with the math shown, a student-friendly "I can" version, and a short list of criteria most likely to cause scorer disagreement. Default to analytic with 4 levels if I didn't specify.
 
-Before you hand over the rubric, have the `alignment-checker` agent review it, then fix or flag what it finds. If agents can't run here, apply its checks yourself.
+Before you hand over the rubric, have the `alignment-checker` agent review it (give it the draft and the source material the user supplied), then fix or flag what it finds. If agents can't run here, apply its checks yourself.

@@ -15,4 +15,4 @@ Plan a unit: $ARGUMENTS
 
 Use the unit-planner skill. Require the exact standards text from me (don't supply it). Ask for calendar constraints if missing. Deliver the one-page overview, alignment matrix, day-by-day/week-by-week table with formative checkpoints and flex days, and a materials list. Flag anything that won't fit.
 
-Before you hand over the unit, have the `alignment-checker` agent review it, then fix or flag what it finds. If agents can't run here, apply its checks yourself.
+Before you hand over the unit, have the `alignment-checker` agent review it (give it the draft and the source material the user supplied), then fix or flag what it finds. If agents can't run here, apply its checks yourself.

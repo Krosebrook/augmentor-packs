@@ -22,4 +22,4 @@ Follow the essay-coach skill. Read the draft (and prompt/rubric if provided; oth
 
 Do not rewrite any of my sentences or paragraphs.
 
-Before you hand over feedback on a paper with citations, have the `citation-auditor` agent review it, then fix or flag what it finds. If agents can't run here, apply its checks yourself.
+Before you hand over feedback on a paper with citations, have the `citation-auditor` agent review it (give it the draft and the source material the user supplied), then fix or flag what it finds. If agents can't run here, apply its checks yourself.

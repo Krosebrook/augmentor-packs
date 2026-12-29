@@ -15,4 +15,4 @@ $ARGUMENTS
 
 Using the adversarial-recommendation-review skill: run claims/evidence, assumptions, counter-case, and pre-mortem passes, then give the verdict memo.
 
-Before you hand over the stress test of a proposal or business case, including its pricing math, have the `proposal-critic` agent review it, then fix or flag what it finds. If agents can't run here, apply its checks yourself.
+Before you hand over the stress test of a proposal or business case, including its pricing math, have the `proposal-critic` agent review it (give it the draft and the source material the user supplied), then fix or flag what it finds. If agents can't run here, apply its checks yourself.

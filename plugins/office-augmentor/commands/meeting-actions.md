@@ -20,4 +20,4 @@ Output, in order:
 4. **Follow-up message** (≤150 words) I can paste into email or chat.
 Every action must trace to the notes.
 
-Before you hand over any follow-up message, have the `draft-critic` agent review it, then fix or flag what it finds. If agents can't run here, apply its checks yourself.
+Before you hand over any follow-up message, have the `draft-critic` agent review it (give it the draft and the source material the user supplied), then fix or flag what it finds. If agents can't run here, apply its checks yourself.

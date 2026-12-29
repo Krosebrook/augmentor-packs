@@ -16,7 +16,7 @@ On Claude Code 2.1.275 or later you can also install in one step from GitHub:
 /plugin install ai-transition-builder --marketplace Krosebrook/augmentor-packs
 ```
 
-**Claude Code only.** This pack has no web or phone version.
+**Claude Code only.** This pack has no web version.
 
 ## Skills
 | Skill | Use it when |

@@ -15,4 +15,4 @@ Draft a school message: $ARGUMENTS
 
 Follow the school-communication skill. Use only the facts I gave; mark anything to fill in `[CONFIRM]`. Give a warm version and a more formal version, one topic, with a clear request. Drafts only — I'll send. Flag anything that might need an advocate or professional.
 
-Before you hand over the message, have the `message-tone-checker` agent review it, then fix or flag what it finds. If agents can't run here, apply its checks yourself.
+Before you hand over the message, have the `message-tone-checker` agent review it (give it the draft and the source material the user supplied), then fix or flag what it finds. If agents can't run here, apply its checks yourself.
