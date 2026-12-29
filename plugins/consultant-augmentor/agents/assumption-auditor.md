@@ -1,6 +1,6 @@
 ---
 name: assumption-auditor
-description: "Read-only auditor for ROI models, forecasts, and business cases (markdown, CSV, or spreadsheet exports). Lists every input and assumption, traces which outputs depend on it, flags unsourced numbers, and identifies the inputs that swing the result most."
+description: "Auditor for ROI models, forecasts, and business cases (markdown, CSV, or spreadsheet exports) that changes no files (it may run read-only commands, and Claude Code asks you before each one). Lists every input and assumption, traces which outputs depend on it, flags unsourced numbers, and identifies the inputs that swing the result most."
 tools: Read, Grep, Glob, Bash
 model: inherit
 ---

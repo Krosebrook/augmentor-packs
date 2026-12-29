@@ -1,6 +1,6 @@
 ---
 name: logic-auditor
-description: "Read-only logic auditor. Reads the specified files or recent diff and reports logical errors (boundaries, unhandled states, data contract mismatches, races, swallowed errors) with file:line evidence and a test case per finding. Use before merging risky changes."
+description: "Logic auditor that changes no files (it may run read-only commands such as git diff or existing tests, and Claude Code asks you before each one). Reads the specified files or recent diff and reports logical errors (boundaries, unhandled states, data contract mismatches, races, swallowed errors) with file:line evidence and a test case per finding. Use before merging risky changes."
 tools: Read, Grep, Glob, Bash
 model: inherit
 ---

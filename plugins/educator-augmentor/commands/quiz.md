@@ -14,3 +14,7 @@ Do not ask for credentials or write a profile. Treat examples as examples. Adapt
 Build a quiz for: $ARGUMENTS
 
 Use the assessment-builder skill. Show the blueprint first and proceed after showing it (I'll adjust if needed). Then output the student version and a separate teacher key with rationales and the misconception each distractor targets. Mark any item based on general knowledge rather than my materials as `[verify]`. If I gave a materials path, build only from it.
+
+Before you hand over the assessment, have the `alignment-checker` agent review it, then fix or flag what it finds. If agents can't run here, apply its checks yourself.
+
+Before you hand over the assessment, have the `bias-accessibility-reviewer` agent review it, then fix or flag what it finds. If agents can't run here, apply its checks yourself.

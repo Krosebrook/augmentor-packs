@@ -14,3 +14,5 @@ Do not ask for credentials or write a profile. Treat examples as examples. Adapt
 $ARGUMENTS
 
 Using the accessibility-checker skill: check contrast (compute from given values only), keyboard and focus, semantics, motion, and target size. Output the issue table with success criteria and fixes, then what passes.
+
+Before you hand over the accessibility findings for files in the repo, have the `a11y-auditor` agent review it, then fix or flag what it finds. If agents can't run here, apply its checks yourself.

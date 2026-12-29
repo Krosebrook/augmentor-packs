@@ -19,3 +19,5 @@ Use the email-triage-and-reply skill:
 3. Draft replies for every **Do now** item (and **Reply** items if there are ≤5), each with `[CHECK: …]` markers for anything I must confirm. Where my decision is needed and unknown, give a yes and a no/later variant.
 4. Flag anything that looks like phishing.
 Do not send anything. Drafts only.
+
+Before you hand over any drafted reply, have the `draft-critic` agent review it, then fix or flag what it finds. If agents can't run here, apply its checks yourself.

@@ -14,3 +14,5 @@ Do not ask for credentials or write a profile. Treat examples as examples. Adapt
 Run a mock interview: $ARGUMENTS
 
 Follow the mock-interview skill. Confirm the setup in one line, then ask one question at a time and wait for my answer, with realistic follow-ups. Don't answer for me. Give structured, scored feedback at the end (or after each answer if I ask) and offer redos on the weakest answers.
+
+When the mock interview ends, offer the `interview-debriefer` agent (it scores the answers, spots patterns and writes a short practice plan).

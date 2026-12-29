@@ -14,3 +14,5 @@ Do not ask for credentials or write a profile. Treat examples as examples. Adapt
 Make plain-language patient education from: $ARGUMENTS
 
 Follow the patient-education-plain-language skill. Use only the clinical content I provided; never add doses, thresholds, or warning signs I didn't supply — mark gaps `[verify: ...]`. Give the draft, an estimated reading level (labeled as an estimate), 3–5 teach-back questions, and a list of what changed from the original so I can check nothing clinical shifted.
+
+Before you hand over the patient material, have the `plain-language-reviewer` agent review it, then fix or flag what it finds. If agents can't run here, apply its checks yourself.

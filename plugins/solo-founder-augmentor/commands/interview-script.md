@@ -14,3 +14,5 @@ Do not ask for credentials or write a profile. Treat examples as examples. Adapt
 Write a discovery interview script for: $ARGUMENTS
 
 Use the customer-discovery skill. If segment or hypotheses are vague, ask me to narrow them first (one message). Deliver: the learning goals, a 30-minute script with timings, follow-up prompts, a commitment ask suited to my stage, a "bad questions I might be tempted to ask → better version" list, and a note-taking template for each interview.
+
+After they run the interviews, offer the `discovery-synthesizer` agent (it turns their notes into evidence-backed patterns with counts and quotes).

@@ -23,3 +23,5 @@ If a path is given, inspect the code. Go through and mark each ✅/⚠️/❌ wi
 7. Logging of model calls and errors.
 8. README with what it does, how to run it, known limitations.
 End with the 3 most important things to fix before showing it to anyone.
+
+Before you hand over the checklist for a change an AI assistant wrote or edited, have the `ai-code-reviewer` agent review it, then fix or flag what it finds. If agents can't run here, apply its checks yourself.

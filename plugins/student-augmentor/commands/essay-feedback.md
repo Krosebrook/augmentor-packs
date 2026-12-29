@@ -21,3 +21,5 @@ Follow the essay-coach skill. Read the draft (and prompt/rubric if provided; oth
 5. 2–3 questions that would push my argument further.
 
 Do not rewrite any of my sentences or paragraphs.
+
+Before you hand over feedback on a paper with citations, have the `citation-auditor` agent review it, then fix or flag what it finds. If agents can't run here, apply its checks yourself.

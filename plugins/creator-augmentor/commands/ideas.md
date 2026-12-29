@@ -14,3 +14,5 @@ Do not ask for credentials or write a profile. Treat examples as examples. Adapt
 Generate content ideas: $ARGUMENTS
 
 Follow the content-ideation skill. Don't claim anything is trending unless I named it. Give ~15 ideas across angles, a scoring table (audience pull, unique angle, effort, goal fit), and working titles plus core promise for the top 5. Then ask which to develop.
+
+If they share an analytics export, offer the `analytics-analyst` agent (it compares what worked with medians and sample sizes and flags weak evidence).

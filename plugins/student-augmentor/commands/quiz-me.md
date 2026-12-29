@@ -18,3 +18,5 @@ Run an active-recall quiz for me on: $ARGUMENTS
 3. Ask **one question at a time**. Wait for my answer. Don't reveal the answer before I respond.
 4. After each answer: mark it Correct / Partly / Incorrect, give a one-to-two sentence explanation, and note the topic.
 5. At the end: score, a list of topics I missed, and offer to turn the misses into flashcards (Anki tab-separated format).
+
+If they want a full timed mock exam, offer the `practice-examiner` agent (it builds and grades one from their own course materials).
