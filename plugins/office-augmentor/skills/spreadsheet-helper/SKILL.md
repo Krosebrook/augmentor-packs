@@ -1,6 +1,6 @@
 ---
 name: spreadsheet-helper
-description: Use when the user needs a spreadsheet formula, wants to understand or debug one, wants to clean or structure data, or wants help analyzing a CSV/Excel/Google Sheets file: pivots, lookups, conditional logic, dates, summary stats, charts. Explains formulas so the user can maintain them.
+description: "Use when the user needs a spreadsheet formula, wants to understand or debug one, wants to clean or structure data, or wants help analyzing a CSV/Excel/Google Sheets file: pivots, lookups, conditional logic, dates, summary stats, charts. Explains formulas so the user can maintain them."
 ---
 
 ## First use in this task

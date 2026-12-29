@@ -1,6 +1,6 @@
 ---
 name: doc-report-drafter
-description: Use when the user needs to write or improve a work document: report, memo, proposal, brief, one-pager, business case, or postmortem. Builds the structure with the user, drafts from the facts and data they supply, and runs a clarity edit. Does not invent data, quotes, or results.
+description: "Use when the user needs to write or improve a work document: report, memo, proposal, brief, one-pager, business case, or postmortem. Builds the structure with the user, drafts from the facts and data they supply, and runs a clarity edit. Does not invent data, quotes, or results."
 ---
 
 ## First use in this task
