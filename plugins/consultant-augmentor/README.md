@@ -8,6 +8,8 @@ Consulting and proposal co-pilot for advisors, solutions architects, and interna
 /plugin install consultant-augmentor@augmentor-packs
 ```
 
+**Claude on the web (no terminal):** these steps are for Claude Code. This pack has no ready-made zip files yet; the [GUI guide](../../access/GUI.md) explains how to build them on a computer with Python.
+
 ## Skills
 | Skill | Use it when |
 |---|---|

@@ -3,12 +3,14 @@
 A creative sparring partner for YouTubers, podcasters, newsletter writers, and social creators. It pressure-tests ideas, drafts hooks and outlines in **your** voice, plans the calendar, and reads the analytics **you** export — you make the creative calls and hit publish. No platform connectors; it never posts, schedules, or messages brands for you.
 
 ## Install
-From inside Claude Code, add the marketplace (a local path, or `Krosebrook/augmentor-packs` on GitHub), then install:
+**Claude Code** (terminal, IDE, or the Desktop app's Code tab): add the marketplace, then install:
 
 ```
-/plugin marketplace add <path-to-claude-packs-or-Krosebrook/augmentor-packs>
+/plugin marketplace add Krosebrook/augmentor-packs
 /plugin install creator-augmentor@augmentor-packs
 ```
+
+**Claude on the web (no terminal):** these steps are for Claude Code. This pack has no ready-made zip files yet; the [GUI guide](../../access/GUI.md) explains how to build them on a computer with Python.
 
 ## Skills
 | Skill | Use it when |

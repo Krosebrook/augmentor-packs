@@ -14,3 +14,5 @@ Do not ask for credentials or write a profile. Treat examples as examples. Adapt
 Help me position: $ARGUMENTS
 
 Use the offer-positioning skill. Go one component at a time, asking for evidence and tagging each claim [evidence] or [hypothesis]. Finish with the positioning canvas, a one-sentence positioning statement, an offer sheet, and the 3 riskiest hypotheses with a test for each this week.
+
+Before you hand over the positioning or page copy, have the `copy-critic` agent review it (give it the draft and the source material the user supplied), then fix or flag what it finds. If agents can't run here, apply its checks yourself.

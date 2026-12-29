@@ -14,3 +14,5 @@ Do not ask for credentials or write a profile. Treat examples as examples. Adapt
 Repurpose this content: $ARGUMENTS
 
 Follow the content-repurposing skill. Mine the strongest moments with timestamps, then produce platform-native pieces for each target. Everything must trace to the source; new claims get `[CHECK]`. Suggest a posting order. Drafts only.
+
+Before you hand over the repurposed pieces, have the `voice-editor` agent review it (give it the draft and the source material the user supplied), then fix or flag what it finds. If agents can't run here, apply its checks yourself.

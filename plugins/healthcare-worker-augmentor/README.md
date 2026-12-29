@@ -3,12 +3,14 @@
 A co-pilot for nurses, respiratory therapists, techs, and other allied health professionals that sharpens your communication and study without touching clinical decisions. It structures, simplifies, and quizzes — **you** assess, decide, document, and follow your facility's policies. It has no EHR, pharmacy, or messaging connectors. **Not medical advice. Never paste PHI.**
 
 ## Install
-From inside Claude Code, add the marketplace (a local path, or `Krosebrook/augmentor-packs` on GitHub), then install:
+**Claude Code** (terminal, IDE, or the Desktop app's Code tab): add the marketplace, then install:
 
 ```
-/plugin marketplace add <path-to-claude-packs-or-Krosebrook/augmentor-packs>
+/plugin marketplace add Krosebrook/augmentor-packs
 /plugin install healthcare-worker-augmentor@augmentor-packs
 ```
+
+**Claude on the web (no terminal):** these steps are for Claude Code. This pack has no ready-made zip files yet; the [GUI guide](../../access/GUI.md) explains how to build them on a computer with Python.
 
 ## Skills
 | Skill | Use it when |

@@ -14,3 +14,7 @@ Do not ask for credentials or write a profile. Treat examples as examples. Adapt
 $ARGUMENTS
 
 Using the logic-audit skill: report each finding with the breaking scenario, expected vs. actual, a test that would expose it, and a narrow fix. Separate confirmed from suspected.
+
+Before you hand over the audit of a large file set or diff, have the `logic-auditor` agent review it (give it the draft and the source material the user supplied), then fix or flag what it finds. If agents can't run here, apply its checks yourself.
+
+Before you hand over findings on a Bash or PowerShell script, have the `script-reviewer` agent review it (give it the draft and the source material the user supplied), then fix or flag what it finds. If agents can't run here, apply its checks yourself.

@@ -14,3 +14,5 @@ Do not ask for credentials or write a profile. Treat examples as examples. Adapt
 Write hooks and a script: $ARGUMENTS
 
 Follow the hooks-and-scripts skill (and voice-consistency if I gave a guide or samples). Give 5–8 hook options with title + thumbnail-text pairs, a beat outline, then the script/talking points. Mark unsupported claims `[CHECK: source]` and leave `[YOUR STORY: ...]` slots instead of inventing anecdotes.
+
+Before you hand over the script, have the `voice-editor` agent review it (give it the draft and the source material the user supplied), then fix or flag what it finds. If agents can't run here, apply its checks yourself.

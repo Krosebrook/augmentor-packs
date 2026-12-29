@@ -18,3 +18,5 @@ Using the pushback-coach skill: if you don't know what I want instead or who's a
 2. 2–3 options/trade-offs I could offer.
 3. The message in **warm**, **neutral**, and **firm** versions — same substance, under 120 words each.
 4. One line on what to do if they push back again.
+
+Before you hand over the reply, have the `draft-critic` agent review it (give it the draft and the source material the user supplied), then fix or flag what it finds. If agents can't run here, apply its checks yourself.

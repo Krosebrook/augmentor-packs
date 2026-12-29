@@ -3,12 +3,14 @@
 A co-pilot for parents and family caregivers that carries some of the mental load: it plans, organizes, drafts, and helps you prepare questions — while **you** make the decisions and professionals give the medical, legal, and benefits answers. The homework helper coaches your kid's thinking instead of handing over answers. No calendar, school-portal, or messaging connectors; it never sends anything.
 
 ## Install
-From inside Claude Code, add the marketplace (a local path, or `Krosebrook/augmentor-packs` on GitHub), then install:
+**Claude Code** (terminal, IDE, or the Desktop app's Code tab): add the marketplace, then install:
 
 ```
-/plugin marketplace add <path-to-claude-packs-or-Krosebrook/augmentor-packs>
+/plugin marketplace add Krosebrook/augmentor-packs
 /plugin install parent-caregiver-augmentor@augmentor-packs
 ```
+
+**Claude on the web (no terminal):** these steps are for Claude Code. A few of this pack's skills are ready as zip files you can upload one at a time; the [GUI guide](../../access/GUI.md) lists them.
 
 ## Skills
 | Skill | Use it when |

@@ -3,18 +3,20 @@
 A knowledge-work co-pilot for Claude Code that makes you faster and sharper without taking the wheel. It sorts, structures, drafts, and critiques — **you** decide and send. No mailbox, calendar, or drive connectors are included; paste or point it at exported files.
 
 ## Install
-From inside Claude Code, add the marketplace (a local path, or `<owner>/<repo>` once it's hosted on GitHub), then install:
+**Claude Code** (terminal, IDE, or the Desktop app's Code tab): add the marketplace, then install:
 
 ```
-/plugin marketplace add <path-to-claude-packs-or-owner/repo>
+/plugin marketplace add Krosebrook/augmentor-packs
 /plugin install office-augmentor@augmentor-packs
 ```
 
-On Claude Code 2.1.275 or later you can also install in one step from a hosted repo:
+On Claude Code 2.1.275 or later you can also install in one step from GitHub:
 
 ```
-/plugin install office-augmentor --marketplace <owner>/<repo>
+/plugin install office-augmentor --marketplace Krosebrook/augmentor-packs
 ```
+
+**Claude on the web (no terminal):** these steps are for Claude Code. A few of this pack's skills are ready as zip files you can upload one at a time; the [GUI guide](../../access/GUI.md) lists them.
 
 ## Skills
 | Skill | Use it when |

@@ -8,6 +8,8 @@ Engineering co-pilot that keeps you the author: hypothesis-driven debugging coac
 /plugin install engineer-augmentor@augmentor-packs
 ```
 
+**Claude Code only.** This pack has no web version.
+
 ## Skills
 | Skill | Use it when |
 |---|---|

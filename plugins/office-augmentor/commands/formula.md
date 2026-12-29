@@ -14,3 +14,5 @@ Do not ask for credentials or write a profile. Treat examples as examples. Adapt
 I need a spreadsheet formula: $ARGUMENTS
 
 Follow the spreadsheet-helper skill. If my app/version or column layout is missing, ask for exactly what's missing first (one short question). Then give: the formula and target cell, a piece-by-piece explanation, edge cases (blanks, missing matches, text-numbers), a fallback for older Excel if you used dynamic-array functions, and one row I can check by hand.
+
+Before you hand over changes to a workbook they exported, have the `formula-auditor` agent review it (give it the draft and the source material the user supplied), then fix or flag what it finds. If agents can't run here, apply its checks yourself.

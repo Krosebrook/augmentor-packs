@@ -14,3 +14,5 @@ Do not ask for credentials or write a profile. Treat examples as examples. Adapt
 Build a safety brief for: $ARGUMENTS
 
 Follow the job-safety-checklist skill. Break the task into steps, prompt hazards and controls (hierarchy of controls), list pre-start checks, and give a 5-minute toolbox-talk outline. State clearly that this supplements my company safety program, OSHA requirements, and manufacturer instructions.
+
+Before you hand over the safety brief, have the `site-safety-reviewer` agent review it (give it the draft and the source material the user supplied), then fix or flag what it finds. If agents can't run here, apply its checks yourself.

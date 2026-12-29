@@ -14,3 +14,5 @@ Do not ask for credentials or write a profile. Treat examples as examples. Adapt
 $ARGUMENTS
 
 Using the design-brief-builder skill: ask me up to 6 questions in one round, then produce the one-page brief with 2–3 named direction options. Do not produce visuals or code. Mark unknowns `[DATA NEEDED]` or `[CONFIRM]`.
+
+Before you hand over the brief, have the `design-critic` agent review it (give it the draft and the source material the user supplied), then fix or flag what it finds. If agents can't run here, apply its checks yourself.

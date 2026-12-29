@@ -1,6 +1,6 @@
 ---
 name: script-reviewer
-description: "Read-only adversarial reviewer for Bash and PowerShell scripts. Flags unquoted expansions, unsafe deletes, missing error handling, non-idempotent steps, hard-coded secrets, and privilege issues, and runs shellcheck/PSScriptAnalyzer if available. Use before running a script on real systems."
+description: "Adversarial reviewer for Bash and PowerShell scripts that changes no files and never runs the script (it may run a linter, and Claude Code asks you first unless you have allowed it). Flags unquoted expansions, unsafe deletes, missing error handling, non-idempotent steps, hard-coded secrets, and privilege issues, and runs shellcheck/PSScriptAnalyzer if available. Use before running a script on real systems."
 tools: Read, Grep, Glob, Bash
 model: inherit
 ---

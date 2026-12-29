@@ -3,18 +3,20 @@
 An academic-integrity-aware study coach for Claude Code. It makes **you** better at learning — it questions, quizzes, checks, and gives feedback. It does not do your graded work for you.
 
 ## Install
-From inside Claude Code, add the marketplace (a local path, or `<owner>/<repo>` once it's hosted on GitHub), then install:
+**Claude Code** (terminal, IDE, or the Desktop app's Code tab): add the marketplace, then install:
 
 ```
-/plugin marketplace add <path-to-claude-packs-or-owner/repo>
+/plugin marketplace add Krosebrook/augmentor-packs
 /plugin install student-augmentor@augmentor-packs
 ```
 
-On Claude Code 2.1.275 or later you can also install in one step from a hosted repo:
+On Claude Code 2.1.275 or later you can also install in one step from GitHub:
 
 ```
-/plugin install student-augmentor --marketplace <owner>/<repo>
+/plugin install student-augmentor --marketplace Krosebrook/augmentor-packs
 ```
+
+**Claude on the web (no terminal):** these steps are for Claude Code. This pack has no ready-made zip files yet; the [GUI guide](../../access/GUI.md) explains how to build them on a computer with Python.
 
 ## Skills (Claude loads these automatically when relevant; you can also run `/student-augmentor:<name>`)
 | Skill | Use it when |

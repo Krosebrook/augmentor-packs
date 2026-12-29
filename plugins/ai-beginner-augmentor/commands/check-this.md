@@ -14,3 +14,5 @@ Do not ask for credentials or write a profile. Treat examples as examples. Adapt
 $ARGUMENTS
 
 Using the answer-checking skill: list each checkable claim (names, numbers, dates, quotes, links, rules, health or money facts) with a risk level, suggest the kind of trusted source to check each one, and mark anything uncertain `[CHECK: …]`. Do not declare anything true from memory. End with what's probably fine, what to check, and what to ask a professional.
+
+Before you hand over your list, have the `answer-checker` agent read the original answer or document the user pasted and compare its findings with yours, then add anything you missed. If agents can't run here, check the original again yourself.

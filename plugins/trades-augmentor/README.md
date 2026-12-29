@@ -3,12 +3,14 @@
 A co-pilot for tradespeople and small contractors that handles the paperwork side faster and helps you study — without pretending to be the code book, the inspector, or your license. It structures scopes, does arithmetic on **your** rates, drafts customer messages for **you** to send, and builds safety checklists you adapt. No accounting, payment, or messaging connectors.
 
 ## Install
-From inside Claude Code, add the marketplace (a local path, or `Krosebrook/augmentor-packs` on GitHub), then install:
+**Claude Code** (terminal, IDE, or the Desktop app's Code tab): add the marketplace, then install:
 
 ```
-/plugin marketplace add <path-to-claude-packs-or-Krosebrook/augmentor-packs>
+/plugin marketplace add Krosebrook/augmentor-packs
 /plugin install trades-augmentor@augmentor-packs
 ```
+
+**Claude on the web (no terminal):** these steps are for Claude Code. This pack has no ready-made zip files yet; the [GUI guide](../../access/GUI.md) explains how to build them on a computer with Python.
 
 ## Skills
 | Skill | Use it when |

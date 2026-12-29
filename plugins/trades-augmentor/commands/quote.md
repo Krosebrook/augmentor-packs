@@ -14,3 +14,5 @@ Do not ask for credentials or write a profile. Treat examples as examples. Adapt
 Build a quote: $ARGUMENTS
 
 Follow the quote-estimate-builder skill. Ask once for any missing numbers (rates, hours, unit costs, markup vs. margin, tax rules, terms) — never invent them; mark unknowns `[DATA NEEDED]`. Output the internal worksheet with formulas, sanity checks, optional good/better/best, and the customer-facing quote with inclusions/exclusions, change-order language, and validity date.
+
+Before you hand over the quote, have the `estimate-checker` agent review it (give it the draft and the source material the user supplied), then fix or flag what it finds. If agents can't run here, apply its checks yourself.

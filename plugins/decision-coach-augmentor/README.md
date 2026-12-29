@@ -14,6 +14,8 @@ Then type `/decision-coach-augmentor:grill-me a new laptop` (or whatever you're 
 
 **Web access:** research uses Claude Code's built-in `WebSearch` and `WebFetch` tools. Claude Code may ask your permission the first time; say yes to let it search. If web search isn't available (for example on some cloud providers, or if you've turned it off), the pack tells you and stops instead of guessing from memory.
 
+**Claude on the web (no terminal):** these steps are for Claude Code. A few of this pack's skills are ready as zip files you can upload one at a time; the [GUI guide](../../access/GUI.md) lists them.
+
 ## Skills
 | Skill | Use it when |
 |---|---|

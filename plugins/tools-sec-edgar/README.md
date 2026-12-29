@@ -6,10 +6,12 @@ Optional MCP tool add-on: look up US public companies on SEC EDGAR — latest fi
 
 ## Install
 ```
-/plugin marketplace add <path-to-claude-packs-or-Krosebrook/augmentor-packs>
+/plugin marketplace add Krosebrook/augmentor-packs
 /plugin install tools-sec-edgar@augmentor-packs
 ```
 Requires Node.js 18+ on your PATH. Check it connected with `/mcp` (server name `sec-edgar`).
+
+**Claude Code only.** This add-on runs a small program on your computer, so it has no web version.
 
 ## What it provides
 - MCP server `sec-edgar` (declared in [`.mcp.json`](.mcp.json), launched as `node ${CLAUDE_PLUGIN_ROOT}/server.mjs`)

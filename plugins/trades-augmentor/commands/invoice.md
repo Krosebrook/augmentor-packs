@@ -14,3 +14,5 @@ Do not ask for credentials or write a profile. Treat examples as examples. Adapt
 Create an invoice from: $ARGUMENTS
 
 Follow the invoicing-and-payments skill. Show all arithmetic, tie each line to the quote or an approved change order, flag anything over quote without approval, mark tax handling `[verify: local tax rules]`, and draft a friendly-to-firm reminder sequence. Not legal or tax advice.
+
+Before you hand over the invoice, have the `estimate-checker` agent review it (give it the draft and the source material the user supplied), then fix or flag what it finds. If agents can't run here, apply its checks yourself.

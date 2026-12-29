@@ -14,3 +14,5 @@ Do not ask for credentials or write a profile. Treat examples as examples. Adapt
 Draft a sponsorship pitch: $ARGUMENTS
 
 Follow the sponsorship-pitch skill. Use only the metrics I gave (with period/source); mark anything missing `[DATA NEEDED]` and any social proof `[TESTIMONIAL NEEDED]`. Give a pitch email under ~150 words, a media-kit outline, and a terms checklist with the disclosure reminder. I'll send it.
+
+Before you hand over the pitch, including its sponsor disclosure, have the `voice-editor` agent review it (give it the draft and the source material the user supplied), then fix or flag what it finds. If agents can't run here, apply its checks yourself.

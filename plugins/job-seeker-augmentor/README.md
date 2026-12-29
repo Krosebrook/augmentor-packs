@@ -3,12 +3,14 @@
 A job-search coach for Claude Code that sharpens your materials and your interviewing — using only your real experience. It tailors, rehearses, tracks, and drafts; **you** decide what's true, what to send, and what to accept. No job-board, LinkedIn, or email connectors; it never applies or sends anything for you.
 
 ## Install
-From inside Claude Code, add the marketplace (a local path, or `Krosebrook/augmentor-packs` on GitHub), then install:
+**Claude Code** (terminal, IDE, or the Desktop app's Code tab): add the marketplace, then install:
 
 ```
-/plugin marketplace add <path-to-claude-packs-or-Krosebrook/augmentor-packs>
+/plugin marketplace add Krosebrook/augmentor-packs
 /plugin install job-seeker-augmentor@augmentor-packs
 ```
+
+**Claude on the web (no terminal):** these steps are for Claude Code. A few of this pack's skills are ready as zip files you can upload one at a time; the [GUI guide](../../access/GUI.md) lists them.
 
 ## Skills
 | Skill | Use it when |

@@ -14,3 +14,5 @@ Do not ask for credentials or write a profile. Treat examples as examples. Adapt
 $ARGUMENTS
 
 Using the engagement-scoper skill: ask up to 5 questions, then draft the scope with explicit out-of-scope, phases with gates, assumptions, acceptance criteria, and pricing math from my rates only.
+
+Before you hand over the scope, have the `proposal-critic` agent review it (give it the draft and the source material the user supplied), then fix or flag what it finds. If agents can't run here, apply its checks yourself.
