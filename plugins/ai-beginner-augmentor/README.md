@@ -12,6 +12,8 @@ A warm, jargon-free starting point for people brand new to AI and Claude: a firs
 
 Then type `/ai-beginner-augmentor:start`.
 
+**Claude on the web or your phone:** plugins don't install there. You can upload this pack's skills one at a time as zip files instead. The [GUI guide](../../access/GUI.md) lists the ready-made zips and how to build the rest.
+
 ## Skills
 | Skill | Use it when |
 |---|---|

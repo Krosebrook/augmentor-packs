@@ -8,6 +8,8 @@ Design co-pilot that sharpens your judgment instead of generating for you: brief
 /plugin install designer-augmentor@augmentor-packs
 ```
 
+**Claude on the web or your phone:** plugins don't install there. You can upload this pack's skills one at a time as zip files instead. The [GUI guide](../../access/GUI.md) lists the ready-made zips and how to build the rest.
+
 ## Skills
 | Skill | Use it when |
 |---|---|

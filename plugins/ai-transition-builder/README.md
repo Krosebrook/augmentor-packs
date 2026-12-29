@@ -3,18 +3,20 @@
 For people with some technical background who are moving into building with AI. It coaches you to build real things — you write and own the code — and checks your work with production habits: evals, security, cost, and shipping.
 
 ## Install
-From inside Claude Code, add the marketplace (a local path, or `<owner>/<repo>` once it's hosted on GitHub), then install:
+**Claude Code** (terminal, IDE, or the Desktop app's Code tab): add the marketplace, then install:
 
 ```
-/plugin marketplace add <path-to-claude-packs-or-owner/repo>
+/plugin marketplace add Krosebrook/augmentor-packs
 /plugin install ai-transition-builder@augmentor-packs
 ```
 
-On Claude Code 2.1.275 or later you can also install in one step from a hosted repo:
+On Claude Code 2.1.275 or later you can also install in one step from GitHub:
 
 ```
-/plugin install ai-transition-builder --marketplace <owner>/<repo>
+/plugin install ai-transition-builder --marketplace Krosebrook/augmentor-packs
 ```
+
+**Claude Code only.** This pack has no web or phone version.
 
 ## Skills
 | Skill | Use it when |

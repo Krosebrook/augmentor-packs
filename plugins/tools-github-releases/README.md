@@ -6,10 +6,12 @@ Optional MCP tool add-on: list GitHub releases, read the latest release notes, a
 
 ## Install
 ```
-/plugin marketplace add <path-to-claude-packs-or-Krosebrook/augmentor-packs>
+/plugin marketplace add Krosebrook/augmentor-packs
 /plugin install tools-github-releases@augmentor-packs
 ```
 Requires Node.js 18+ on your PATH. Check it connected with `/mcp` (server name `github-releases`).
+
+**Claude Code only.** This add-on runs a small program on your computer, so it has no web or phone version.
 
 ## What it provides
 - MCP server `github-releases` (declared in [`.mcp.json`](.mcp.json), launched as `node ${CLAUDE_PLUGIN_ROOT}/server.mjs`)

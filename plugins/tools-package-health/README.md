@@ -6,10 +6,12 @@ Optional MCP tool add-on: npm and PyPI package metadata, maintenance signals, an
 
 ## Install
 ```
-/plugin marketplace add <path-to-claude-packs-or-Krosebrook/augmentor-packs>
+/plugin marketplace add Krosebrook/augmentor-packs
 /plugin install tools-package-health@augmentor-packs
 ```
 Requires Node.js 18+ on your PATH. Check it connected with `/mcp` (server name `package-health`).
+
+**Claude Code only.** This add-on runs a small program on your computer, so it has no web or phone version.
 
 ## What it provides
 - MCP server `package-health` (declared in [`.mcp.json`](.mcp.json), launched as `node ${CLAUDE_PLUGIN_ROOT}/server.mjs`)
