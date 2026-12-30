@@ -1,6 +1,6 @@
 # Augmentor Packs
 
-[![Validate](https://github.com/Krosebrook/augmentor-packs/actions/workflows/validate.yml/badge.svg)](https://github.com/Krosebrook/augmentor-packs/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-026BD2)](LICENSE)
+[![Validate](https://github.com/Krosebrook/augmentor-packs/actions/workflows/validate.yml/badge.svg)](https://github.com/Krosebrook/augmentor-packs/actions/workflows/validate.yml) [![Release](https://img.shields.io/github/v/release/Krosebrook/augmentor-packs?color=026BD2)](https://github.com/Krosebrook/augmentor-packs/releases) [![License: MIT](https://img.shields.io/badge/license-MIT-026BD2)](LICENSE)
 
 Fifteen practical AI coaching packs built around one simple idea: help you think through decisions and check your own work without taking over or writing for you.
 
@@ -52,7 +52,7 @@ Documentation: [docs/index.md](docs/index.md) ([installation](docs/installation.
 | [`engineer-augmentor`](plugins/engineer-augmentor) | Software engineers | Advanced | 8 | 4 | 2 |
 | [`consultant-augmentor`](plugins/consultant-augmentor) | Consultants, solutions architects, enablement leads | Intermediate | 7 | 4 | 2 |
 
-Level = how much tech or AI experience a pack assumes (Beginner / Intermediate / Advanced); see [levels](docs/index.md#levels).
+Totals across the 15 coaching packs: 117 skills (100 non-developer web skills + 17 developer skills), 69 slash commands, and 30 subagents, plus 5 optional MCP tool add-ons (122 skills across 20 plugins). Level indicates how much tech or AI experience a pack assumes (Beginner / Intermediate / Advanced); see [levels](docs/index.md#levels).
 
 No MCP servers, hooks, executables, or API tokens in any augmentor pack. Every pack is pure skills, commands or subagents. `decision-coach-augmentor` uses Claude Code's built-in, read-only `WebSearch` and `WebFetch` tools for research (Claude Code may ask your permission).
 

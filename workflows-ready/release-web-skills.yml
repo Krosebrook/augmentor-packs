@@ -26,13 +26,13 @@ jobs:
       - name: Validate marketplace manifests and skill frontmatter
         run: python3 scripts/validate.py
 
-      - name: Build and validate 99 non-tech web skill ZIPs
+      - name: Build and validate 100 non-tech web skill ZIPs
         run: python3 scripts/build_web_zips.py
 
-      - name: Bundle all 99 web skills into a single archive for release
+      - name: Bundle all 100 web skills into a single archive for release
         run: |
           cd dist/web-skills
-          zip -r ../augmentor-packs-all-99-web-skills.zip . -x "claude-duet-starter/*"
+          zip -r ../augmentor-packs-all-100-web-skills.zip . -x "claude-duet-starter/*"
 
       - name: Upload built ZIP artifacts
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
@@ -40,7 +40,7 @@ jobs:
           name: augmentor-web-skill-zips
           path: |
             dist/web-skills/claude-duet-starter/*.zip
-            dist/augmentor-packs-all-99-web-skills.zip
+            dist/augmentor-packs-all-100-web-skills.zip
 
   draft-release:
     needs: build-web-zips
@@ -68,6 +68,6 @@ jobs:
           fi
           gh release upload "${GITHUB_REF_NAME}" \
             release-assets/claude-duet-starter/*.zip \
-            release-assets/augmentor-packs-all-99-web-skills.zip \
+            release-assets/augmentor-packs-all-100-web-skills.zip \
             --repo "${{ github.repository }}" \
             --clobber

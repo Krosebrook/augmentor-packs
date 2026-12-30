@@ -1,6 +1,6 @@
 # Augmentor Packs from a command line (CLI)
 
-Inside Claude Code, enter `/plugin marketplace add Krosebrook/augmentor-packs`, then `/plugin install office-augmentor@augmentor-packs` for the office example. Test a coaching task before enabling optional add-ons.
+Inside Claude Code, enter `/plugin marketplace add Krosebrook/augmentor-packs`, then `/plugin install office-augmentor@augmentor-packs` for the office example. Test a coaching task before installing optional add-ons.
 
 ## Local terminal
 

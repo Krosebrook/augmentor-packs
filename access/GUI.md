@@ -9,17 +9,17 @@ Claude Duet automatically inherits custom skills uploaded to your Claude account
 1. Download any ready-to-upload starter `.zip` below (do not unzip it):
    - Beginner starter set: [first-week-tour.zip](https://krosebrook.github.io/downloads/first-week-tour.zip), [question-coach.zip](https://krosebrook.github.io/downloads/question-coach.zip), [answer-checking.zip](https://krosebrook.github.io/downloads/answer-checking.zip), [privacy-basics.zip](https://krosebrook.github.io/downloads/privacy-basics.zip)
    - Everyday work and life: [email-triage-and-reply.zip](https://krosebrook.github.io/downloads/email-triage-and-reply.zip), [meeting-prep-and-actions.zip](https://krosebrook.github.io/downloads/meeting-prep-and-actions.zip), [intake-grill.zip](https://krosebrook.github.io/downloads/intake-grill.zip), [doctor-visit-prep.zip](https://krosebrook.github.io/downloads/doctor-visit-prep.zip), [interview-prep.zip](https://krosebrook.github.io/downloads/interview-prep.zip)
-2. In Claude on the web, open **Settings > Capabilities** and turn on **Create and edit files** (Code execution).
-3. Open **Customize > Skills**, click **+ Add > Upload skill**, and select the `.zip` file.
+2. In Claude on the web, open `Settings > Capabilities` and turn on `Create and edit files` (Code execution).
+3. Open `Customize > Skills`, click `+ Add > Upload skill`, and select the `.zip` file.
 4. Toggle the skill on. Claude and Claude Duet will load it automatically when your request matches.
 
 ## Manual copy-paste (any AI chat)
 
 If you prefer not to upload a file, open any pack under `plugins/`, open a skill's `SKILL.md`, and paste the workflow into chat alongside your task. Keep private data out of shared chats.
 
-## Developers and maintainers (building all 99 ZIPs locally)
+## Developers and maintainers (building all 100 ZIPs locally)
 
-To package all 99 non-developer skills across all 13 packs locally, run `python3 scripts/build_web_zips.py` (outputs to `dist/web-skills/`).
+To package all 100 non-developer skills across all 13 non-technical packs locally, run `python3 scripts/build_web_zips.py` (outputs to `dist/web-skills/`).
 
 ## Where work runs
 
