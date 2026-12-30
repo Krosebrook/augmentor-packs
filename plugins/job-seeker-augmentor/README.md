@@ -23,6 +23,7 @@ A job-search coach for Claude Code that sharpens your materials and your intervi
 | `offer-negotiation` | Evaluating an offer and preparing a negotiation script with your own market data |
 | `application-tracker` | Keeping a pipeline of applications, follow-ups, and next actions in a CSV/Markdown file |
 | `skills-gap-plan` | Comparing your skills with target roles and building a realistic learning plan |
+| `employer-demo-pitch` | Showing one employer you can do the job when you lack a credential: research, a small demo, and the pitch, including for a role that isn't posted |
 
 ## Commands
 - `/job-seeker-augmentor:tailor [resume path] [posting path or URL text] [cover letter? y/n]`

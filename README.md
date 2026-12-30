@@ -45,7 +45,7 @@ Documentation: [docs/index.md](docs/index.md) ([installation](docs/installation.
 | [`solo-founder-augmentor`](plugins/solo-founder-augmentor) | Solo founders | Intermediate | 9 | 5 | 2 |
 | [`healthcare-worker-augmentor`](plugins/healthcare-worker-augmentor) | Nurses and allied health (not medical advice) | Beginner | 7 | 4 | 2 |
 | [`trades-augmentor`](plugins/trades-augmentor) | Electricians, plumbers, HVAC techs, contractors | Beginner | 8 | 5 | 2 |
-| [`job-seeker-augmentor`](plugins/job-seeker-augmentor) | Job seekers and career changers | Beginner | 8 | 4 | 2 |
+| [`job-seeker-augmentor`](plugins/job-seeker-augmentor) | Job seekers and career changers | Beginner | 9 | 4 | 2 |
 | [`creator-augmentor`](plugins/creator-augmentor) | Content creators | Beginner | 8 | 4 | 2 |
 | [`parent-caregiver-augmentor`](plugins/parent-caregiver-augmentor) | Parents and family caregivers | Beginner | 9 | 5 | 2 |
 | [`designer-augmentor`](plugins/designer-augmentor) | Product, UX or UI designers | Intermediate | 7 | 4 | 2 |

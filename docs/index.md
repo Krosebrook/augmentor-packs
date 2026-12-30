@@ -30,7 +30,7 @@ Full details: [guardrails](guardrails.md).
 | [solo-founder-augmentor](packs/solo-founder-augmentor.md) | Solo founders | Intermediate | 9 | 5 | 2 | business |
 | [healthcare-worker-augmentor](packs/healthcare-worker-augmentor.md) | Nurses and allied health (not medical advice) | Beginner | 7 | 4 | 2 | health |
 | [trades-augmentor](packs/trades-augmentor.md) | Electricians, plumbers, HVAC techs, contractors | Beginner | 8 | 5 | 2 | productivity |
-| [job-seeker-augmentor](packs/job-seeker-augmentor.md) | Job seekers and career changers | Beginner | 8 | 4 | 2 | career |
+| [job-seeker-augmentor](packs/job-seeker-augmentor.md) | Job seekers and career changers | Beginner | 9 | 4 | 2 | career |
 | [creator-augmentor](packs/creator-augmentor.md) | Content creators | Beginner | 8 | 4 | 2 | creative |
 | [parent-caregiver-augmentor](packs/parent-caregiver-augmentor.md) | Parents and family caregivers | Beginner | 9 | 5 | 2 | lifestyle |
 | [designer-augmentor](packs/designer-augmentor.md) | Product, UX, and UI designers | Intermediate | 7 | 4 | 2 | design |

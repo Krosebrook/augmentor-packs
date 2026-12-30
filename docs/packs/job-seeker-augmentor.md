@@ -1,8 +1,8 @@
 # Job Seeker Augmentor (`job-seeker-augmentor`)
 
-> Job-search coach that keeps you honest and in charge: resume tailoring to a posting without fabrication, interview prep and mock interviews, STAR story bank, networking outreach drafts you send yourself, offer evaluation and negotiation, an application tracker, and a skills-gap plan.
+> Job-search coach that keeps you honest and in charge: resume tailoring to a posting without fabrication, interview prep and mock interviews, STAR story bank, networking outreach drafts you send yourself, offer evaluation and negotiation, an application tracker, a skills-gap plan, and employer-specific demos that show ability when a credential is missing.
 
-Version 1.4.0 · License MIT · Source: [`plugins/job-seeker-augmentor`](../../plugins/job-seeker-augmentor) · Pack README: [README](../../plugins/job-seeker-augmentor/README.md)
+Version 1.5.0 · License MIT · Source: [`plugins/job-seeker-augmentor`](../../plugins/job-seeker-augmentor) · Pack README: [README](../../plugins/job-seeker-augmentor/README.md)
 
 **Level: Beginner** ([what levels mean](../index.md#levels)). Resumes and interviews; no technical knowledge needed.
 
@@ -30,6 +30,14 @@ Skills load automatically when your request matches their description. You can a
 **Example prompt:** “Set up an application tracker CSV and add these three applications. What's due this week?”
 
 Source: [SKILL.md](../../plugins/job-seeker-augmentor/skills/application-tracker/SKILL.md)
+
+### `employer-demo-pitch`
+
+**When to use:** Use when the user wants a job but lacks a degree, certification or background the posting asks for, or wants to stand out by building a small working demo for one employer: "I don't have the degree", "how do I prove I can do this job", "build something for my interview", "they liked me but have no opening", "help me pitch the boss on hiring me". Researches one employer from public sources, maps what the job really does, plans and tests a demo with made-up data, prepares the user to explain it, and builds the case for a role that isn't posted. Not for resume wording (resume-tailoring), general question practice (interview-prep, mock-interview) or a multi-month learning plan (skills-gap-plan).
+
+**Example prompt:** “The posting asks for a degree I don't have. Help me build a small demo for this company and explain it in the interview.”
+
+Source: [SKILL.md](../../plugins/job-seeker-augmentor/skills/employer-demo-pitch/SKILL.md)
 
 ### `interview-prep`
 
@@ -160,6 +168,7 @@ Source: [interview-debriefer.md](../../plugins/job-seeker-augmentor/agents/inter
 - Outreach and follow-ups are drafts you personalize and send. It doesn't scrape profiles or invent shared connections.
 - Salary and market data come from sources you gather; negotiation scripts use your numbers.
 - Interview prep coaches *your* answers; it doesn't script answers about experience you don't have.
+- Demos use made-up data and public business information, say what AI did, and never stand in for a legally required licence.
 - Not legal advice on offers, non-competes, discrimination, or visas — those go to qualified professionals.
 
 See [guardrails](../guardrails.md) for the principles behind these rules.
