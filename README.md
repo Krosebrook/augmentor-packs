@@ -1,32 +1,36 @@
-# Loxihart Ballast · Cadence Packs
+# Augmentor Packs
 
 [![Validate](https://github.com/Krosebrook/augmentor-packs/actions/workflows/validate.yml/badge.svg)](https://github.com/Krosebrook/augmentor-packs/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-026BD2)](LICENSE)
 
-> **Not a developer? Using Claude in your browser or desktop app?** Skip the terminal commands below. Start with the [7-Day Claude Duet Quick-Start & 1-Click Downloads](https://krosebrook.github.io/duet.html) or open the [GUI guide](access/GUI.md) for 1-click `.zip` installs.
+Fifteen practical AI coaching packs built around one simple idea: help you think through decisions and check your own work without taking over or writing for you.
 
-## Choose your interface
+## What this helps you do
 
-| Interface | Where you work | First step |
-| --- | --- | --- |
-| [GUI guide](access/GUI.md) | Web browser, desktop app, mobile app or IDE panel | Download a 1-click `.zip` skill or paste one coaching exercise. |
-| [CLI guide](access/CLI.md) | Local terminal, IDE terminal or remote shell | Install one coaching pack inside Claude Code. |
+Instead of spitting out generic copy you have to fix later, each pack acts like a sharp, patient coach tailored to your role:
 
-Five optional stdio add-ons require a host that can launch Node.js 18+ and reach their public data sources. Without them, supply the data yourself or leave live facts unverified.
+- Everyday life and learning: packs for complete AI beginners, students (respecting academic integrity), parents and caregivers, job seekers, and big buying decisions.
+- Work and trades: packs for office teams, teachers (you stay the grader), nurses and healthcare staff (workflow help, never medical advice), contractors, tradespeople, creators or solo founders.
+- Technical roles: packs for designers, software engineers, consultants or builders learning to ship with AI.
 
-## First use
+Every pack asks the questions a good mentor would ask, catches mistakes a good reviewer would catch, and drafts the tedious structure so you own the final call.
 
-The coaching packs ask only for missing context. Delegates return gaps to the caller. The five optional MCP add-ons remain separate and require their own setup.
+## Is this safe and up to date?
 
-Try "Set this up for my workflow" with a specific task. Answer only what matters, say "skip" for a generic draft, or "reset setup" to start over. Answers stay in the task instructions. Host chat retention still applies. No automatic account sync or profile storage.
+- No ghostwriting or hidden actions: nothing is sent, posted, or graded on your behalf.
+- No invented facts: when a fact, price, or source is missing, the pack flags it clearly (`[CHECK]` or `[DATA NEEDED]`) instead of making something up.
+- Zero code required for the core packs: all 15 coaching packs are pure plain-text instructions with no hidden scripts, hooks, or API tokens.
+- Verified in December 2026: every pack is checked automatically by CI on every change.
 
-> Loxihart Suite: `Loxihart Ballast` (`loxihart-ballast`) · Architectural Role: Cadence Packs · Lexicon: *Ballast*
-> Purpose: Claude Code plugin marketplace of coaching, verification, and workflow acceleration packs.
+## How to start (no coding required)
 
-Fifteen Claude Code augmentor packs (plus five optional tool add-ons) built on one idea: augment the human, don't replace them. Every pack coaches, scaffolds, checks, and accelerates *your* work. It asks the questions a good mentor would, catches the errors a good reviewer would, and drafts the boring parts for you to own. It doesn't ghostwrite graded work, send messages on your behalf, grade your students, or invent facts and data.
+1. If you use Claude in your web browser or desktop app, open the [7-Day Claude Duet Quick-Start](https://krosebrook.github.io/duet.html) or the [GUI guide](access/GUI.md) to grab a single-file `.zip` starter pack.
+2. If you are brand new to AI and want a step-by-step walkthrough, start with [docs/beginners/getting-started.md](docs/beginners/getting-started.md) and try `ai-beginner-augmentor`.
 
-Marketplace name: `augmentor-packs` · Owner: Kyle (@Krosebrook) · License: MIT
+## Under the hood (for developers)
 
-> New to AI? [Start here](docs/beginners/getting-started.md): install Claude Code and your first pack step by step, then try [`ai-beginner-augmentor`](plugins/ai-beginner-augmentor). Also: [first 10 minutes](docs/beginners/first-10-minutes.md) · [glossary](docs/beginners/glossary.md) · [troubleshooting](docs/beginners/troubleshooting-for-beginners.md).
+For engineers installing packs via Claude Code or adding the five optional Node.js MCP data add-ons, the full catalog and commands are below.
+
+Marketplace name: `augmentor-packs` · Owner: Kyle (`@Krosebrook`) · License: MIT
 
 Documentation: [docs/index.md](docs/index.md) ([installation](docs/installation.md) · [packs](docs/index.md#pack-comparison) · [guardrails](docs/guardrails.md) · [contributing](CONTRIBUTING.md) · [releasing](docs/releasing.md) · [roadmap](docs/roadmap.md) · [FAQ](docs/faq.md) · [changelog](CHANGELOG.md))
 
@@ -44,18 +48,18 @@ Documentation: [docs/index.md](docs/index.md) ([installation](docs/installation.
 | [`job-seeker-augmentor`](plugins/job-seeker-augmentor) | Job seekers and career changers | Beginner | 8 | 4 | 2 |
 | [`creator-augmentor`](plugins/creator-augmentor) | Content creators | Beginner | 8 | 4 | 2 |
 | [`parent-caregiver-augmentor`](plugins/parent-caregiver-augmentor) | Parents and family caregivers | Beginner | 9 | 5 | 2 |
-| [`designer-augmentor`](plugins/designer-augmentor) | Product, UX, and UI designers | Intermediate | 7 | 4 | 2 |
+| [`designer-augmentor`](plugins/designer-augmentor) | Product, UX or UI designers | Intermediate | 7 | 4 | 2 |
 | [`engineer-augmentor`](plugins/engineer-augmentor) | Software engineers | Advanced | 8 | 4 | 2 |
 | [`consultant-augmentor`](plugins/consultant-augmentor) | Consultants, solutions architects, enablement leads | Intermediate | 7 | 4 | 2 |
 
-**Level** = how much tech or AI experience a pack assumes (Beginner / Intermediate / Advanced); see [levels](docs/index.md#levels).
+Level = how much tech or AI experience a pack assumes (Beginner / Intermediate / Advanced); see [levels](docs/index.md#levels).
 
-No MCP servers, hooks, executables, or API keys in any augmentor pack. Every pack is pure skills, commands, and subagents. `decision-coach-augmentor` uses Claude Code's built-in, read-only `WebSearch` and `WebFetch` tools for research (Claude Code may ask your permission).
+No MCP servers, hooks, executables, or API tokens in any augmentor pack. Every pack is pure skills, commands or subagents. `decision-coach-augmentor` uses Claude Code's built-in, read-only `WebSearch` and `WebFetch` tools for research (Claude Code may ask your permission).
 
 ### Optional tool add-ons (MCP)
-Separate, opt-in plugins that run a local zero-dependency Node.js MCP server (Node 18+) and call public, key-free APIs. Install them only if you want live data; see [docs/packs/tools.md](docs/packs/tools.md).
+Separate, opt-in plugins that run a local zero-dependency Node.js MCP server (Node 18+) and call public, open APIs. Install them only if you want live data; see [docs/packs/tools.md](docs/packs/tools.md).
 
-| Plugin | What it does | Key needed |
+| Plugin | What it does | Auth needed |
 |---|---|---|
 | [`tools-package-health`](plugins/tools-package-health) | npm/PyPI metadata, OSV vulnerabilities, health verdict | none |
 | [`tools-github-releases`](plugins/tools-github-releases) | Releases, latest notes, changelog between tags | none (optional `GITHUB_TOKEN` env var) |
@@ -99,9 +103,9 @@ Inside Claude Code:
 From a shell, the equivalent CLI commands are `claude plugin marketplace add <path-or-owner/repo>` and `claude plugin install <name>@augmentor-packs`. Run `/reload-plugins` (or start a new session) after installing.
 
 ## Using a pack
-- **Skills** load automatically when your request matches their description, or run one directly as `/<plugin>:<skill>` (e.g. `/student-augmentor:socratic-tutor`).
-- **Commands** are explicit shortcuts: `/<plugin>:<command> [args]` (e.g. `/office-augmentor:triage-inbox inbox.txt`).
-- **Agents** are subagents Claude can delegate to, or you can call them with `@agent-<plugin>:<agent>` (e.g. `@agent-ai-transition-builder:ai-code-reviewer`).
+- Skills load automatically when your request matches their description, or run one directly as `/<plugin>:<skill>` (e.g. `/student-augmentor:socratic-tutor`).
+- Commands are explicit shortcuts: `/<plugin>:<command> [args]` (e.g. `/office-augmentor:triage-inbox inbox.txt`).
+- Agents are subagents Claude can delegate to, or you can call them with `@agent-<plugin>:<agent>` (e.g. `@agent-ai-transition-builder:ai-code-reviewer`).
 
 ## Layout
 
@@ -136,8 +140,8 @@ node scripts/test_tools.mjs                    # live MCP stdio test (network)
 ```
 
 ## Design principles
-1. **You do the thinking; the pack sequences it.** Hints before answers, feedback before rewrites, questions before plans.
-2. **No invented facts.** Sources, standards, statistics, testimonials, and figures come from you; gaps are marked (`[CHECK]`, `[DATA NEEDED]`, `[verify]`).
-3. **Drafts, not actions.** Nothing is sent, posted, or graded on your behalf.
-4. **Opinionated defaults, stated plainly** and easy to override.
-5. **Not professional advice.** Legal, tax, HR, and medical questions go to qualified people.
+1. You do the thinking while the pack sequences it: Hints before answers, feedback before rewrites, questions before plans.
+2. No invented facts: Sources, standards, statistics, testimonials or figures come from you; gaps are marked (`[CHECK]`, `[DATA NEEDED]`, `[verify]`).
+3. Drafts, not actions: Nothing is sent, posted, or graded on your behalf.
+4. Opinionated defaults, stated plainly and easy to override.
+5. Not professional advice: Legal, tax, HR or medical questions go to qualified people.
