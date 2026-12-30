@@ -1,5 +1,7 @@
 # Loxihart Ballast · Cadence Packs
 
+[![Validate](https://github.com/Krosebrook/augmentor-packs/actions/workflows/validate.yml/badge.svg)](https://github.com/Krosebrook/augmentor-packs/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-026BD2)](LICENSE)
+
 > **Not a developer? Using Claude in your browser or desktop app?** Skip the terminal commands below. Start with the [7-Day Claude Duet Quick-Start & 1-Click Downloads](https://krosebrook.github.io/duet.html) or open the [GUI guide](access/GUI.md) for 1-click `.zip` installs.
 
 ## Choose your interface
@@ -17,16 +19,16 @@ The coaching packs ask only for missing context. Delegates return gaps to the ca
 
 Try "Set this up for my workflow" with a specific task. Answer only what matters, say "skip" for a generic draft, or "reset setup" to start over. Answers stay in the task instructions. Host chat retention still applies. No automatic account sync or profile storage.
 
-> **Loxihart Suite:** `Loxihart Ballast` (`loxihart-ballast`) · **Architectural Role:** Cadence Packs · **Lexicon:** *Ballast*
-> **Purpose:** Claude Code plugin marketplace of coaching, verification, and workflow acceleration packs.
+> Loxihart Suite: `Loxihart Ballast` (`loxihart-ballast`) · Architectural Role: Cadence Packs · Lexicon: *Ballast*
+> Purpose: Claude Code plugin marketplace of coaching, verification, and workflow acceleration packs.
 
-Fifteen Claude Code augmentor packs (plus five optional tool add-ons) built on one idea: **augment the human, don't replace them.** Every pack coaches, scaffolds, checks, and accelerates *your* work. It asks the questions a good mentor would, catches the errors a good reviewer would, and drafts the boring parts for you to own. It doesn't ghostwrite graded work, send messages on your behalf, grade your students, or invent facts and data.
+Fifteen Claude Code augmentor packs (plus five optional tool add-ons) built on one idea: augment the human, don't replace them. Every pack coaches, scaffolds, checks, and accelerates *your* work. It asks the questions a good mentor would, catches the errors a good reviewer would, and drafts the boring parts for you to own. It doesn't ghostwrite graded work, send messages on your behalf, grade your students, or invent facts and data.
 
-Marketplace name: **`augmentor-packs`** · Owner: Kyle Rosebrook · License: MIT
+Marketplace name: `augmentor-packs` · Owner: Kyle (@Krosebrook) · License: MIT
 
-> **New to AI? [Start here](docs/beginners/getting-started.md):** install Claude Code and your first pack step by step, then try [`ai-beginner-augmentor`](plugins/ai-beginner-augmentor). Also: [first 10 minutes](docs/beginners/first-10-minutes.md) · [glossary](docs/beginners/glossary.md) · [troubleshooting](docs/beginners/troubleshooting-for-beginners.md).
+> New to AI? [Start here](docs/beginners/getting-started.md): install Claude Code and your first pack step by step, then try [`ai-beginner-augmentor`](plugins/ai-beginner-augmentor). Also: [first 10 minutes](docs/beginners/first-10-minutes.md) · [glossary](docs/beginners/glossary.md) · [troubleshooting](docs/beginners/troubleshooting-for-beginners.md).
 
-**Documentation:** [docs/index.md](docs/index.md) ([installation](docs/installation.md) · [packs](docs/index.md#pack-comparison) · [guardrails](docs/guardrails.md) · [contributing](CONTRIBUTING.md) · [releasing](docs/releasing.md) · [roadmap](docs/roadmap.md) · [FAQ](docs/faq.md) · [changelog](CHANGELOG.md))
+Documentation: [docs/index.md](docs/index.md) ([installation](docs/installation.md) · [packs](docs/index.md#pack-comparison) · [guardrails](docs/guardrails.md) · [contributing](CONTRIBUTING.md) · [releasing](docs/releasing.md) · [roadmap](docs/roadmap.md) · [FAQ](docs/faq.md) · [changelog](CHANGELOG.md))
 
 | Plugin | For | Level | Skills | Commands | Agents |
 |---|---|---|---|---|---|
@@ -58,7 +60,7 @@ Separate, opt-in plugins that run a local zero-dependency Node.js MCP server (No
 | [`tools-package-health`](plugins/tools-package-health) | npm/PyPI metadata, OSV vulnerabilities, health verdict | none |
 | [`tools-github-releases`](plugins/tools-github-releases) | Releases, latest notes, changelog between tags | none (optional `GITHUB_TOKEN` env var) |
 | [`tools-holidays-nager`](plugins/tools-holidays-nager) | Public holidays and business-day math | none |
-| [`tools-sec-edgar`](plugins/tools-sec-edgar) | SEC filings, key financials, XBRL history | none (optional `sec_user_agent` option) |
+| [`tools-sec-edgar`](plugins/tools-sec-edgar) | SEC filings, primary financials, XBRL history | none (optional `sec_user_agent` option) |
 | [`tools-domain-checks`](plugins/tools-domain-checks) | DNS (DoH), RDAP registration/expiry, TLS expiry | none |
 
 ## Install in Claude Code (CLI)
