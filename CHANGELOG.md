@@ -3,6 +3,8 @@
 All notable changes to this marketplace are documented here. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [semver](https://semver.org/), per plugin. See [docs/releasing.md](docs/releasing.md).
 
 ## [Unreleased]
+### Added
+- **job-seeker-augmentor 1.5.0:** new `employer-demo-pitch` skill for people who lack a degree, certification or background a posting asks for. Covers checking the credential gap, researching one employer from public sources, practising its real tasks, building a small demo with made-up data, explaining it (including AI's part), and making the case for a role that isn't posted.
 
 ## [1.4.1] - 2026-11-12
 ### Changed
